@@ -25,7 +25,7 @@ const goals = [
     image: "imagens/pai.jpg",
     targetDate: "2037-01-01T00:00:00",
     startDate: "2027-01-01T00:00:00",
-    quote: "E eu vou ver o Corinthians campeão da Libertadores na Neo Química Arena."
+    quote: "Legado não é o que você deixa para as pessoas, mas o que deixa nelas."
   }
 ];
 
